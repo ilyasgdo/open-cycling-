@@ -1,0 +1,30 @@
+{
+  "name": "Velo.Tests.PlayMode",
+  "rootNamespace": "Velo.Tests.PlayMode",
+  "references": [
+    "Velo.Core.Data",
+    "Velo.Core.Simulation",
+    "Velo.Network",
+    "Velo.Procedural",
+    "Velo.Presentation",
+    "Unity.Addressables",
+    "Unity.Burst",
+    "Unity.Collections",
+    "Unity.Mathematics",
+    "Unity.ResourceManager",
+    "UnityEngine.TestRunner"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

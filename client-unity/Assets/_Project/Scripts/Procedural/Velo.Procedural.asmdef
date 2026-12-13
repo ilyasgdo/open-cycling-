@@ -1,0 +1,19 @@
+{
+  "name": "Velo.Procedural",
+  "rootNamespace": "Velo.Procedural",
+  "references": [
+    "Velo.Core.Data",
+    "Unity.Burst",
+    "Unity.Collections",
+    "Unity.Mathematics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

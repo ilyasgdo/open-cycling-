@@ -1,0 +1,749 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a72d1ab34f5487082f5b916ee45f41, type: 3}
+  m_Name: Catalog_Theme_v2_Photoreal
+  m_EditorClassIdentifier: Velo.Presentation::Velo.Presentation.Assets.ThemeCatalogSO
+  ThemeId: theme_v2_photoreal
+  DisplayName: Theme v2 (Photorealistic V3 PBR)
+  LightingProfile: {fileID: 11400000, guid: 8887d502dbe3140f886985ee2e96c925, type: 2}
+  Entries:
+  - Id: 0
+    Kind: 1
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: c1533954f3c104066a6b4a32e0fe487d
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 0
+  - Id: 1
+    Kind: 1
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 8d63dc5e2c8f14020b5b5b3e02589520
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 0
+  - Id: 2
+    Kind: 1
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 9621a0ca48f974191ae233dbe3f73cd5
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 0
+  - Id: 3
+    Kind: 1
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 42a0a317aaa964286be0a3142d197375
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 0
+  - Id: 4
+    Kind: 1
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: ad972f717d38b4da0be5ffac30566d86
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 0
+  - Id: 5
+    Kind: 2
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: c9dc9f5c59ec443f091f326cb587af03
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs:
+    - m_AssetGUID: 4aab868436b4c49589516c4e88b4a0bd
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MeshRef:
+      m_AssetGUID: 8addaf9749aaf43b597e3d975cf8c5a5
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants:
+    - MeshRef:
+        m_AssetGUID: b7f7475e030d149afb17221248037a85
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: b9476c099643a48b6b54e2f70e4ac699
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs:
+      - m_AssetGUID: b74a8c746bb3044c098b11805f941291
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    - MeshRef:
+        m_AssetGUID: 9d64ad3a5c27643e8afa89af90bc5058
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: ab27dca0db4924394b05fdd2b4569a9f
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs:
+      - m_AssetGUID: 0bf0929d34f5149e2af21ec36a61595e
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    CastShadows: 1
+  - Id: 6
+    Kind: 2
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: a7a5e695510a1492db93211c793240aa
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs:
+    - m_AssetGUID: a4b2cd8ebbfd8485c93c9cf908682e85
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MeshRef:
+      m_AssetGUID: bcf0ced5ef765410a85ab85750047174
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants:
+    - MeshRef:
+        m_AssetGUID: 56f3f8515d20142aaba81b92fd1113be
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: 5d9a19382db3140a9b1973c0375a2d8b
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs:
+      - m_AssetGUID: b6c89f98062584e04b28228ed914c283
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    - MeshRef:
+        m_AssetGUID: e4869bb24914c4f75be214e9854183fe
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: 5c9f622239ca7406d9d1622cf24b913c
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs:
+      - m_AssetGUID: b386fbab9cf6f4dde969fdacb3d53464
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    - MeshRef:
+        m_AssetGUID: 5d353aea059024865bbe13af90ea1437
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: 30eb09476887e4808a17403876ea0cbb
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs:
+      - m_AssetGUID: 051d10506ffaf469c959dcddbd2da841
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    CastShadows: 1
+  - Id: 7
+    Kind: 2
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 1739dff0fa7a54b28b8a8bc2be3f3669
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: b849969dac439401a894fd4b9e769423
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants:
+    - MeshRef:
+        m_AssetGUID: 0125ce9cc20c54d2088759ff2b95e2f2
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: 3b49859f764dc49399904caa5f641a77
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs: []
+    - MeshRef:
+        m_AssetGUID: 1a2a54364250d46f09a53198ee5b4b21
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: 343cfe13154174542ba52aa921a8839d
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs: []
+    CastShadows: 1
+  - Id: 8
+    Kind: 2
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: d84315663abd34f06b57cc7cb68a9f80
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs:
+    - m_AssetGUID: b756145547afa433a9d39b808e3ee549
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    - m_AssetGUID: 1568a8e610eb345c1a046df887350388
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MeshRef:
+      m_AssetGUID: 9350e220864e241fe96289335562ba9a
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 9
+    Kind: 2
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: bea22cd38ae7c4838b33f935bd373ac0
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs:
+    - m_AssetGUID: 2a65bd6645ce44020a078be0bf0bf7b2
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    - m_AssetGUID: cbef363357fb44b88826d314c5d8f578
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MeshRef:
+      m_AssetGUID: fd65f34da2a5c42d58f809e1da727398
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 10
+    Kind: 1
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 2d3687c72aec64ad4981b5a545f8b633
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 0
+  - Id: 11
+    Kind: 2
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: d3f618a509a664678bbf73a62cafc770
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: aafa873127855405fa3a2f4a16253722
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 12
+    Kind: 2
+    PrefabRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: c59739c2b951d4242871f150e569d8c8
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs:
+    - m_AssetGUID: 68d426384a1c546d096612b8d49ba007
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    - m_AssetGUID: 1033fc14519c547209599e4501eac82d
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MeshRef:
+      m_AssetGUID: eb53dd2b0ffb04200a7e27c388a83d7a
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants:
+    - MeshRef:
+        m_AssetGUID: b2a493c655b524185a94cb97c4f01b67
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: dfb3cb156f9454e489d4af34de0d40fe
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs:
+      - m_AssetGUID: f655592ec104f48d49d1d10b49d616bb
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      - m_AssetGUID: 6c430c9274192488da2c42981f5aaea6
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    - MeshRef:
+        m_AssetGUID: 474cda0cda2ac4b3aa933484e7dbadc7
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: 36a3d9d27f7674c5a99235937ef45e87
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs:
+      - m_AssetGUID: 3d8fbf36491f74389aa4f00c5f632bff
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      - m_AssetGUID: 8e928a7baa7fa4c5884ece29f1a9db74
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    - MeshRef:
+        m_AssetGUID: 8b5504bcd975a40b08f550a9e0519535
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      MaterialRef:
+        m_AssetGUID: bf9177d5be65c4ebab3445b45f798779
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      ExtraMaterialRefs:
+      - m_AssetGUID: 37caeca397f5340eb8ea93faf2e79906
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+      - m_AssetGUID: 94dae8071b209438ab9fff53aeba8c39
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    CastShadows: 0
+  - Id: 13
+    Kind: 0
+    PrefabRef:
+      m_AssetGUID: d89c518dcf8584b77996c218bda71260
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 14
+    Kind: 0
+    PrefabRef:
+      m_AssetGUID: 52294f7fa2a714e629db1c8d7225e729
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 15
+    Kind: 0
+    PrefabRef:
+      m_AssetGUID: d6d447e6ba4a840359d9e5daa380217f
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 16
+    Kind: 0
+    PrefabRef:
+      m_AssetGUID: d0796401b27274f149e6f6f2abf66944
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 17
+    Kind: 0
+    PrefabRef:
+      m_AssetGUID: f8e0f21ffc6194c178f73edae972aba6
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 18
+    Kind: 0
+    PrefabRef:
+      m_AssetGUID: d98fd3120102949a7818c02be36b1f01
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 19
+    Kind: 0
+    PrefabRef:
+      m_AssetGUID: 68e7a3a82571a4d5fa0fd18ea91c1732
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 20
+    Kind: 0
+    PrefabRef:
+      m_AssetGUID: f7c694701349444b8b0c1a468e0213c3
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1
+  - Id: 21
+    Kind: 0
+    PrefabRef:
+      m_AssetGUID: 4925d76ea359b4d46aea38d8a247ea9b
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    MaterialRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraMaterialRefs: []
+    MeshRef:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    ExtraVariants: []
+    CastShadows: 1

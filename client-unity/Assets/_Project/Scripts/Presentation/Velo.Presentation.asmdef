@@ -1,0 +1,30 @@
+{
+  "name": "Velo.Presentation",
+  "rootNamespace": "Velo.Presentation",
+  "references": [
+    "Velo.Core.Data",
+    "Velo.Core.Simulation",
+    "Velo.Hardware",
+    "Velo.Network",
+    "Velo.Procedural",
+    "Unity.Addressables",
+    "Unity.Burst",
+    "Unity.Collections",
+    "Unity.InputSystem",
+    "Unity.Mathematics",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.ResourceManager",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

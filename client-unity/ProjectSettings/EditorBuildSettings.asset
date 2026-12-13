@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/MainRide.unity
+    guid: 06c53a1554b1a44c1b6f4fae0f434be3
+  - enabled: 1
+    path: Assets/_Project/Scenes/Sandbox_Phase01.unity
+    guid: f9380b958b8e74bd29c36a9f7d9199ef
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: b79e7b3dbd91a4b8e96c8c7d2519a5f2, type: 2}

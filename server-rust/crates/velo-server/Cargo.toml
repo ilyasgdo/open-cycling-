@@ -1,0 +1,18 @@
+[package]
+name = "velo-server"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+velo-aoi = { path = "../velo-aoi" }
+velo-bots = { path = "../velo-bots" }
+velo-physics = { path = "../velo-physics" }
+velo-protocol = { path = "../velo-protocol" }

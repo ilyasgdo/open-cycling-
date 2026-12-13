@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/velo-protocol",
+    "crates/velo-physics",
+    "crates/velo-aoi",
+    "crates/velo-bots",
+    "crates/velo-server",
+    "crates/velo-loadgen",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tokio = { version = "1.42", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"

@@ -1,0 +1,35 @@
+{
+  "name": "Velo.CesiumBridge",
+  "rootNamespace": "Velo.Presentation.CesiumBridge",
+  "references": [
+    "Velo.Core.Data",
+    "Velo.Procedural",
+    "Velo.Presentation",
+    "CesiumForUnity",
+    "Unity.Splines",
+    "Unity.Mathematics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "VELO_HAS_CESIUM",
+    "VELO_HAS_SPLINES"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.cesium.unity",
+      "expression": "1.0.0",
+      "define": "VELO_HAS_CESIUM"
+    },
+    {
+      "name": "com.unity.splines",
+      "expression": "1.0.0",
+      "define": "VELO_HAS_SPLINES"
+    }
+  ],
+  "noEngineReferences": false
+}

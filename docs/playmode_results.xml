@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-03 07:41:55Z" end-time="2026-12-03 07:42:24Z" duration="29.158395">
+  <test-suite type="TestSuite" id="1016" name="VELO" fullname="VELO" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-03 07:41:55Z" end-time="2026-12-03 07:42:24Z" duration="29.158395" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1012" name="Velo.Tests.PlayMode.dll" fullname="/Users/ilyas/Documents/test/velo/client-unity/Library/ScriptAssemblies/Velo.Tests.PlayMode.dll" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-03 07:41:55Z" end-time="2026-12-03 07:42:24Z" duration="29.154811" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="19534" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1013" name="Velo" fullname="Velo" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-03 07:41:55Z" end-time="2026-12-03 07:42:24Z" duration="29.154509" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1014" name="Tests" fullname="Velo.Tests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-03 07:41:55Z" end-time="2026-12-03 07:42:24Z" duration="29.154317" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1015" name="PlayMode" fullname="Velo.Tests.PlayMode" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-03 07:41:55Z" end-time="2026-12-03 07:42:24Z" duration="29.154070" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1004" name="MapTo3DPlayModeTests" fullname="Velo.Tests.PlayMode.MapTo3DPlayModeTests" classname="Velo.Tests.PlayMode.MapTo3DPlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-03 07:41:55Z" end-time="2026-12-03 07:42:01Z" duration="6.175226" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1005" name="MapTo3D_15kmReferenceGpx_ColdAndCachedTiming_ZeroGcStreaming_AndThemeSwap" fullname="Velo.Tests.PlayMode.MapTo3DPlayModeTests.MapTo3D_15kmReferenceGpx_ColdAndCachedTiming_ZeroGcStreaming_AndThemeSwap" methodname="MapTo3D_15kmReferenceGpx_ColdAndCachedTiming_ZeroGcStreaming_AndThemeSwap" classname="Velo.Tests.PlayMode.MapTo3DPlayModeTests" runstate="Runnable" seed="367123256" result="Passed" start-time="2026-12-03 07:41:55Z" end-time="2026-12-03 07:42:01Z" duration="6.169992" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[VELO Map-to-3D 15km Benchmark] Cold=0.22s | Cached=0.17s | RoadChunks=60 | TerrainTiles=1004 | Props=10745 | PropDrawCalls=17 | CPU=0.079 ms/frame | GC=0 B
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1006" name="MultiplayerPlayModeTests" fullname="Velo.Tests.PlayMode.MultiplayerPlayModeTests" classname="Velo.Tests.PlayMode.MultiplayerPlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-03 07:42:01Z" end-time="2026-12-03 07:42:01Z" duration="0.023230" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1007" name="MultiplayerPoolSync_80NeighborsUnderDegradedNetwork_Runs60FpsZeroGc" fullname="Velo.Tests.PlayMode.MultiplayerPlayModeTests.MultiplayerPoolSync_80NeighborsUnderDegradedNetwork_Runs60FpsZeroGc" methodname="MultiplayerPoolSync_80NeighborsUnderDegradedNetwork_Runs60FpsZeroGc" classname="Velo.Tests.PlayMode.MultiplayerPlayModeTests" runstate="Runnable" seed="1890934924" result="Passed" start-time="2026-12-03 07:42:01Z" end-time="2026-12-03 07:42:01Z" duration="0.019396" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[Phase06 PlayMode] 80 AoI neighbors Hermite + RiderVisualPool avg CPU = 0.046 ms/frame (dropped=0, delivered=15)
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1008" name="SandboxPhase01PlayModeTests" fullname="Velo.Tests.PlayMode.SandboxPhase01PlayModeTests" classname="Velo.Tests.PlayMode.SandboxPhase01PlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-03 07:42:01Z" end-time="2026-12-03 07:42:10Z" duration="8.756497" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1009" name="SandboxPhase01_ZeroGcAllocInSteadyState_AndThemeSwapCycle" fullname="Velo.Tests.PlayMode.SandboxPhase01PlayModeTests.SandboxPhase01_ZeroGcAllocInSteadyState_AndThemeSwapCycle" methodname="SandboxPhase01_ZeroGcAllocInSteadyState_AndThemeSwapCycle" classname="Velo.Tests.PlayMode.SandboxPhase01PlayModeTests" runstate="Runnable" seed="1660692363" result="Passed" start-time="2026-12-03 07:42:01Z" end-time="2026-12-03 07:42:10Z" duration="8.756160" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[VELO PlayMode Benchmark] 30 real URP frames Zero-GC PASS: 0.281 ms/frame wall | Avatars=100 | Props=4992 | PropDrawCalls=24
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1010" name="ThemeV2SwapAndMainRidePlayModeTests" fullname="Velo.Tests.PlayMode.ThemeV2SwapAndMainRidePlayModeTests" classname="Velo.Tests.PlayMode.ThemeV2SwapAndMainRidePlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-03 07:42:10Z" end-time="2026-12-03 07:42:24Z" duration="14.198436" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1011" name="MainRide_LiveSwap_ThemeV1_To_ThemeV2Photoreal_Runs60FpsZeroGcInBothThemes" fullname="Velo.Tests.PlayMode.ThemeV2SwapAndMainRidePlayModeTests.MainRide_LiveSwap_ThemeV1_To_ThemeV2Photoreal_Runs60FpsZeroGcInBothThemes" methodname="MainRide_LiveSwap_ThemeV1_To_ThemeV2Photoreal_Runs60FpsZeroGcInBothThemes" classname="Velo.Tests.PlayMode.ThemeV2SwapAndMainRidePlayModeTests" runstate="Runnable" seed="1832876081" result="Passed" start-time="2026-12-03 07:42:10Z" end-time="2026-12-03 07:42:24Z" duration="14.197974" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[Phase08 PlayMode] Theme v1 Stylized: 0.156 ms/f, propDrawCalls=14, 0 B GC | Theme v2 Photoreal: 0.248 ms/f, propDrawCalls=18, 0 B GC | avatars=100
+Saving results to: /Users/ilyas/Library/Application Support/VELO/VELO/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

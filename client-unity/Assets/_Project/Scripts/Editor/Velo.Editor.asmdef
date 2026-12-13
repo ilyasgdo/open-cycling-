@@ -1,0 +1,27 @@
+{
+  "name": "Velo.Editor",
+  "rootNamespace": "Velo.Editor",
+  "references": [
+    "Velo.Core.Data",
+    "Velo.Core.Simulation",
+    "Velo.Presentation",
+    "Unity.Addressables",
+    "Unity.Addressables.Editor",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.ResourceManager",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "frame_climber_starter",
+      "name": "Velo Carbon Starter",
+      "slot": "Frame",
+      "asset_id": "Bike_Frame_Climber",
+      "required_level": 1,
+      "cost_currency": 0,
+      "mass_kg": 6.4,
+      "cda_m2": 0.270,
+      "crr_delta": 0.0,
+      "is_time_trial": false
+    },
+    {
+      "id": "frame_climber_feather",
+      "name": "Velo Alpe Featherlight SL",
+      "slot": "Frame",
+      "asset_id": "Bike_Frame_Climber",
+      "required_level": 5,
+      "cost_currency": 45000,
+      "mass_kg": 4.9,
+      "cda_m2": 0.275,
+      "crr_delta": 0.0,
+      "is_time_trial": false
+    },
+    {
+      "id": "frame_aero_blade",
+      "name": "Velo Aero Blade RS",
+      "slot": "Frame",
+      "asset_id": "Bike_Frame_Aero",
+      "required_level": 4,
+      "cost_currency": 42000,
+      "mass_kg": 6.8,
+      "cda_m2": 0.228,
+      "crr_delta": 0.0,
+      "is_time_trial": false
+    },
+    {
+      "id": "frame_tt_chrono",
+      "name": "Velo Chrono TT Pro",
+      "slot": "Frame",
+      "asset_id": "Bike_Frame_Aero",
+      "required_level": 8,
+      "cost_currency": 75000,
+      "mass_kg": 7.1,
+      "cda_m2": 0.198,
+      "crr_delta": 0.0,
+      "is_time_trial": true
+    },
+    {
+      "id": "frame_gravel_explorer",
+      "name": "Velo Terra Gravel",
+      "slot": "Frame",
+      "asset_id": "Bike_Frame_Climber",
+      "required_level": 3,
+      "cost_currency": 30000,
+      "mass_kg": 7.4,
+      "cda_m2": 0.295,
+      "crr_delta": -0.0012,
+      "is_time_trial": false
+    },
+    {
+      "id": "wheels_standard_alloy",
+      "name": "Alloy Training 30mm",
+      "slot": "Wheelset",
+      "asset_id": "Bike_Wheel_Standard",
+      "required_level": 1,
+      "cost_currency": 0,
+      "mass_kg": 1.85,
+      "cda_m2": 0.055,
+      "crr_delta": 0.0,
+      "is_time_trial": false
+    },
+    {
+      "id": "wheels_lightweight_climb",
+      "name": "Summit Carbon 28mm",
+      "slot": "Wheelset",
+      "asset_id": "Bike_Wheel_Standard",
+      "required_level": 5,
+      "cost_currency": 35000,
+      "mass_kg": 1.15,
+      "cda_m2": 0.052,
+      "crr_delta": -0.0002,
+      "is_time_trial": false
+    },
+    {
+      "id": "wheels_deep_aero80",
+      "name": "Vortex Aero 80mm Carbon",
+      "slot": "Wheelset",
+      "asset_id": "Bike_Wheel_Deep",
+      "required_level": 4,
+      "cost_currency": 38000,
+      "mass_kg": 1.75,
+      "cda_m2": 0.032,
+      "crr_delta": -0.0003,
+      "is_time_trial": false
+    },
+    {
+      "id": "helmet_aero_pro",
+      "name": "Aero Shell Helmet",
+      "slot": "Helmet",
+      "asset_id": "Avatar_Rider",
+      "required_level": 2,
+      "cost_currency": 12000,
+      "mass_kg": 0.25,
+      "cda_m2": -0.008,
+      "crr_delta": 0.0,
+      "is_time_trial": false
+    },
+    {
+      "id": "kit_velo_pro",
+      "name": "VELO Factory Skinsuit",
+      "slot": "Jersey",
+      "asset_id": "Avatar_Rider",
+      "required_level": 2,
+      "cost_currency": 10000,
+      "mass_kg": 0.0,
+      "cda_m2": -0.005,
+      "crr_delta": 0.0,
+      "is_time_trial": false
+    }
+  ]
+}

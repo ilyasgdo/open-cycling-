@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Velo_TriplanarTerrain_Mat
+  m_Shader: {fileID: 4800000, guid: 0b237575fd4274e5cb1bdf741b5e8074, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _GrassTex:
+        m_Texture: {fileID: 2800000, guid: e3a53b91d6ed448f4be7a4232cf4de80, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RockTex:
+        m_Texture: {fileID: 2800000, guid: 1da9965144c524adfb9658aad187016d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SatelliteTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SnowTex:
+        m_Texture: {fileID: 2800000, guid: dd095a3450d1f4b038d9cade8c9666c5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _RockSlopeEnd: 0.28
+    - _RockSlopeStart: 0.11
+    - _Smoothness: 0.14
+    - _SnowBlendRange: 120
+    - _SnowStartHeight: 240
+    - _TileScale: 0.055
+    - _UseSatellite: 0
+    m_Colors:
+    - _ForestColor: {r: 0.4, g: 0.58, b: 0.3, a: 1}
+    - _GrassColor: {r: 0.76, g: 0.9, b: 0.58, a: 1}
+    - _MeadowWarmColor: {r: 0.78, g: 0.76, b: 0.46, a: 1}
+    - _RockColor: {r: 0.76, g: 0.77, b: 0.8, a: 1}
+    - _SatBounds: {r: 0, g: 0, b: 0.00025, a: 0.00025}
+    - _SnowColor: {r: 0.96, g: 0.98, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

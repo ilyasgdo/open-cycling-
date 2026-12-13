@@ -1,0 +1,14 @@
+[package]
+name = "velo-loadgen"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+tokio.workspace = true
+velo-physics = { path = "../velo-physics" }
+velo-protocol = { path = "../velo-protocol" }
+velo-server = { path = "../velo-server" }

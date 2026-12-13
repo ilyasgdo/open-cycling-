@@ -1,0 +1,18 @@
+<workout_file>
+  <author>VELO</author>
+  <name>Threshold 3x5min Intervals</name>
+  <description>Warmup ramp, 3x5min at 100% FTP with 2min recovery, 3min FreeRide SIM block, and cooldown.</description>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="300" PowerLow="0.45" PowerHigh="0.70">
+      <textevent timeoffset="0" message="Easy spinning to warm up the legs"/>
+    </Warmup>
+    <IntervalsT Repeat="3" OnDuration="300" OffDuration="120" OnPower="1.00" OffPower="0.55" Cadence="90" CadenceResting="80">
+      <textevent timeoffset="0" message="Hold steady threshold power at 90 rpm!"/>
+    </IntervalsT>
+    <FreeRide Duration="180">
+      <textevent timeoffset="0" message="FreeRide block: trainer switches to SIM gradient mode!"/>
+    </FreeRide>
+    <Cooldown Duration="300" PowerHigh="0.60" PowerLow="0.40"/>
+  </workout>
+</workout_file>

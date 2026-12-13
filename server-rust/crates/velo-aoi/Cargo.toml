@@ -1,0 +1,10 @@
+[package]
+name = "velo-aoi"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+velo-protocol = { path = "../velo-protocol" }

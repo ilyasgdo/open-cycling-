@@ -1,0 +1,21 @@
+services:
+  velo-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: velo-multiplayer-server
+    restart: unless-stopped
+    ports:
+      - "7777:7777/udp"   # Temps réel 5 Hz (positions, peloton, drafting)
+      - "7778:7778/tcp"   # Handshake & messages fiables (segments, courses)
+      - "9090:9090/tcp"   # Métriques Prometheus (/metrics)
+    environment:
+      - VELO_UDP_BIND=0.0.0.0:7777
+      - VELO_TCP_BIND=0.0.0.0:7778
+      - VELO_METRICS_BIND=0.0.0.0:9090
+      - VELO_ROUTE_ID=${VELO_ROUTE_ID:-3}
+      - RUST_LOG=info
+    deploy:
+      resources:
+        limits:
+          memory: 256M

@@ -1,0 +1,65 @@
+name: VELO CI
+
+on:
+  push:
+    branches: [main, "phase/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  static-architecture-guardrails:
+    name: Static Architecture & Zero-GC Checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run Phase 01–08 architectural, physics, hardware, Map-to-3D, workout, multiplayer, gamification & Theme v2 verifiers
+        run: |
+          python3 scripts/verify_phase01.py
+          python3 scripts/verify_phase02.py
+          python3 scripts/verify_phase03.py
+          python3 scripts/verify_phase04.py
+          python3 scripts/verify_phase05.py
+          python3 scripts/verify_phase06.py
+          python3 scripts/verify_phase07.py
+          python3 scripts/verify_phase08.py
+
+  rust-workspace:
+    name: Rust Format, Clippy & Tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: server-rust
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: server-rust -> target
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Clippy strict (warnings denied)
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Unit tests
+        run: cargo test --workspace
+
+  unity-editmode-tests:
+    name: Unity EditMode Tests (when license configured)
+    runs-on: ubuntu-latest
+    if: ${{ secrets.UNITY_LICENSE != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: game-ci/unity-test-runner@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          projectPath: client-unity
+          testMode: EditMode

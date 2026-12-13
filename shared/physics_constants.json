@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "fixed_dt_seconds": 0.016666666666666666,
+  "fixed_hz": 60,
+  "gravity_mps2": 9.80665,
+  "air_density_sea_level_kgm3": 1.225,
+  "scale_height_meters": 8500.0,
+  "drivetrain_efficiency": 0.975,
+  "wheel_inertia_equivalent_mass_kg": 0.35,
+  "min_speed_floor_mps": 0.5,
+  "max_rear_wheel_force_newtons": 350.0,
+  "supertuck": {
+    "min_speed_mps": 15.833333333333334,
+    "max_grade": -0.03,
+    "max_cadence_rpm": 10.0,
+    "cda_multiplier": 0.82
+  },
+  "drafting": {
+    "min_distance_m": 0.5,
+    "max_distance_m": 15.0,
+    "max_lateral_offset_m": 1.5,
+    "single_rider_max_reduction": 0.33,
+    "peloton_max_reduction": 0.40,
+    "min_speed_mps": 4.0
+  },
+  "surfaces": {
+    "asphalt": {
+      "crr": 0.0040,
+      "tire_friction_mu": 0.85
+    },
+    "cobblestone": {
+      "crr": 0.0095,
+      "tire_friction_mu": 0.65
+    },
+    "gravel": {
+      "crr": 0.0085,
+      "tire_friction_mu": 0.60
+    },
+    "dirt": {
+      "crr": 0.0110,
+      "tire_friction_mu": 0.55
+    }
+  }
+}

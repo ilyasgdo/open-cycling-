@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="73" result="Passed" total="73" passed="73" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.2865765">
+  <test-suite type="TestSuite" id="1000" name="VELO" fullname="VELO" runstate="Runnable" testcasecount="73" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.286577" total="73" passed="73" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1003" name="Unity.Addressables.DocExampleCode.Editor.Tests.dll" fullname="/Users/ilyas/Documents/test/velo/client-unity/Library/ScriptAssemblies/Unity.Addressables.DocExampleCode.Editor.Tests.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.008336" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="19433" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1004" name="AddressableAssets" fullname="AddressableAssets" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.008079" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1005" name="DocExampleCode" fullname="AddressableAssets.DocExampleCode" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.007958" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="TestStub" fullname="AddressableAssets.DocExampleCode.TestStub" classname="AddressableAssets.DocExampleCode.TestStub" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.007516" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1002" name="RequiredTest" fullname="AddressableAssets.DocExampleCode.TestStub.RequiredTest" methodname="RequiredTest" classname="AddressableAssets.DocExampleCode.TestStub" runstate="Runnable" seed="2065915581" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.002361" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1102" name="Velo.Tests.EditMode.dll" fullname="/Users/ilyas/Documents/test/velo/client-unity/Library/ScriptAssemblies/Velo.Tests.EditMode.dll" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.275056" total="72" passed="72" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="19433" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1103" name="Velo" fullname="Velo" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.274868" total="72" passed="72" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1104" name="Tests" fullname="Velo.Tests" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.274798" total="72" passed="72" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1105" name="EditMode" fullname="Velo.Tests.EditMode" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.274587" total="72" passed="72" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1013" name="BleBinaryParsersTests" fullname="Velo.Tests.EditMode.BleBinaryParsersTests" classname="Velo.Tests.EditMode.BleBinaryParsersTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.007014" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1019" name="AllBleParsers_AllocateZeroBytesInSteadyState" fullname="Velo.Tests.EditMode.BleBinaryParsersTests.AllBleParsers_AllocateZeroBytesInSteadyState" methodname="AllBleParsers_AllocateZeroBytesInSteadyState" classname="Velo.Tests.EditMode.BleBinaryParsersTests" runstate="Runnable" seed="843615167" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.003209" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="AntFecCodec_EncodesCommandsAndDecodesTrainerPage0x19" fullname="Velo.Tests.EditMode.BleBinaryParsersTests.AntFecCodec_EncodesCommandsAndDecodesTrainerPage0x19" methodname="AntFecCodec_EncodesCommandsAndDecodesTrainerPage0x19" classname="Velo.Tests.EditMode.BleBinaryParsersTests" runstate="Runnable" seed="979572268" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.002053" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1017" name="CpsAndCsc_ParsePowerAndHandleUint16Rollover" fullname="Velo.Tests.EditMode.BleBinaryParsersTests.CpsAndCsc_ParsePowerAndHandleUint16Rollover" methodname="CpsAndCsc_ParsePowerAndHandleUint16Rollover" classname="Velo.Tests.EditMode.BleBinaryParsersTests" runstate="Runnable" seed="36732070" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000403" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="FtmsControlPoint_EncodesSimAndErgAndDecodesAckResponse" fullname="Velo.Tests.EditMode.BleBinaryParsersTests.FtmsControlPoint_EncodesSimAndErgAndDecodesAckResponse" methodname="FtmsControlPoint_EncodesSimAndErgAndDecodesAckResponse" classname="Velo.Tests.EditMode.BleBinaryParsersTests" runstate="Runnable" seed="1272379275" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000580" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="FtmsIndoorBikeData_ParsesSpeedCadencePowerAndHeartRate" fullname="Velo.Tests.EditMode.BleBinaryParsersTests.FtmsIndoorBikeData_ParsesSpeedCadencePowerAndHeartRate" methodname="FtmsIndoorBikeData_ParsesSpeedCadencePowerAndHeartRate" classname="Velo.Tests.EditMode.BleBinaryParsersTests" runstate="Runnable" seed="59015911" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000093" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="HrsMeasurement_Parses8BitAnd16BitAndRrInterval" fullname="Velo.Tests.EditMode.BleBinaryParsersTests.HrsMeasurement_Parses8BitAnd16BitAndRrInterval" methodname="HrsMeasurement_Parses8BitAnd16BitAndRrInterval" classname="Velo.Tests.EditMode.BleBinaryParsersTests" runstate="Runnable" seed="163105901" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000096" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1020" name="CyclistPhysicsTests" fullname="Velo.Tests.EditMode.CyclistPhysicsTests" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.012041" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1029" name="Descent6Pct_ActivatesSupertuckAndReducesDrag" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.Descent6Pct_ActivatesSupertuckAndReducesDrag" methodname="Descent6Pct_ActivatesSupertuckAndReducesDrag" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="1161759461" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001464" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="Determinism_TwoIdenticalRunsOver3600TicksProduceBitIdenticalResults" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.Determinism_TwoIdenticalRunsOver3600TicksProduceBitIdenticalResults" methodname="Determinism_TwoIdenticalRunsOver3600TicksProduceBitIdenticalResults" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="1581148199" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001130" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1030" name="SprintAccelerationFromZero_ProducesRealisticSpeedWithoutNaNOrSpike" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SprintAccelerationFromZero_ProducesRealisticSpeedWithoutNaNOrSpike" methodname="SprintAccelerationFromZero_ProducesRealisticSpeedWithoutNaNOrSpike" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="1628998740" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001316" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1028" name="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.006794" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1021" name="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;flat_200w&quot;,200.0f,85.0f,0.0f,0.0f,Asphalt,9.0f,120.0f,9.4288f,9.4289f)" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;flat_200w&quot;,200.0f,85.0f,0.0f,0.0f,Asphalt,9.0f,120.0f,9.4288f,9.4289f)" methodname="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="92734054" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001375" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1022" name="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;flat_300w&quot;,300.0f,90.0f,0.0f,0.0f,Asphalt,10.0f,120.0f,10.9434f,10.9434f)" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;flat_300w&quot;,300.0f,90.0f,0.0f,0.0f,Asphalt,10.0f,120.0f,10.9434f,10.9434f)" methodname="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="525005901" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001036" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1023" name="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;flat_400w&quot;,400.0f,95.0f,0.0f,0.0f,Asphalt,12.0f,120.0f,12.1377f,12.1377f)" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;flat_400w&quot;,400.0f,95.0f,0.0f,0.0f,Asphalt,12.0f,120.0f,12.1377f,12.1377f)" methodname="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="451899715" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001025" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1024" name="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;climb_5pct_250w&quot;,250.0f,80.0f,0.05f,500.0f,Asphalt,5.0f,60.0f,5.02f,5.02f)" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;climb_5pct_250w&quot;,250.0f,80.0f,0.05f,500.0f,Asphalt,5.0f,60.0f,5.02f,5.02f)" methodname="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="277516832" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000568" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1025" name="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;climb_10pct_280w&quot;,280.0f,72.0f,0.1f,1200.0f,Asphalt,3.0f,60.0f,3.1763f,3.1763f)" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;climb_10pct_280w&quot;,280.0f,72.0f,0.1f,1200.0f,Asphalt,3.0f,60.0f,3.1763f,3.1763f)" methodname="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="1547943822" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000560" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1026" name="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;climb_15pct_300w&quot;,300.0f,65.0f,0.15f,1800.0f,Asphalt,2.0f,60.0f,2.3431f,2.3431f)" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;climb_15pct_300w&quot;,300.0f,65.0f,0.15f,1800.0f,Asphalt,2.0f,60.0f,2.3431f,2.3431f)" methodname="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="1183272808" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000562" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1027" name="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;cobblestone_250w&quot;,250.0f,85.0f,0.0f,0.0f,Cobblestone,8.0f,120.0f,9.5367f,9.5368f)" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec(&quot;cobblestone_250w&quot;,250.0f,85.0f,0.0f,0.0f,Cobblestone,8.0f,120.0f,9.5367f,9.5368f)" methodname="SteadyStateVectors_MatchAnalyticalWithinHalfPercent_AndRustParityWithin1cmPerSec" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="816185540" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001032" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1032" name="SteepClimbZeroPower_StopsCleanlyWithoutRollingBackwards" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.SteepClimbZeroPower_StopsCleanlyWithoutRollingBackwards" methodname="SteepClimbZeroPower_StopsCleanlyWithoutRollingBackwards" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="953383506" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000160" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1031" name="TightCornerR25m_TriggersAutomaticBrakingAndLeanAngle" fullname="Velo.Tests.EditMode.CyclistPhysicsTests.TightCornerR25m_TriggersAutomaticBrakingAndLeanAngle" methodname="TightCornerR25m_TriggersAutomaticBrakingAndLeanAngle" classname="Velo.Tests.EditMode.CyclistPhysicsTests" runstate="Runnable" seed="1403839013" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000338" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1034" name="DraftingAndSteeringTests" fullname="Velo.Tests.EditMode.DraftingAndSteeringTests" classname="Velo.Tests.EditMode.DraftingAndSteeringTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.030622" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1035" name="DirectWheelDrafting_ReducesCdABetween25And35Percent" fullname="Velo.Tests.EditMode.DraftingAndSteeringTests.DirectWheelDrafting_ReducesCdABetween25And35Percent" methodname="DirectWheelDrafting_ReducesCdABetween25And35Percent" classname="Velo.Tests.EditMode.DraftingAndSteeringTests" runstate="Runnable" seed="1999020557" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.019146" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="Drafting_IsZeroOutsideConeOrInTimeTrialMode" fullname="Velo.Tests.EditMode.DraftingAndSteeringTests.Drafting_IsZeroOutsideConeOrInTimeTrialMode" methodname="Drafting_IsZeroOutsideConeOrInTimeTrialMode" classname="Velo.Tests.EditMode.DraftingAndSteeringTests" runstate="Runnable" seed="479511430" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000780" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1038" name="FasterRider_OvertakesLaterallyWithoutBlockingAndStaysOnRoad" fullname="Velo.Tests.EditMode.DraftingAndSteeringTests.FasterRider_OvertakesLaterallyWithoutBlockingAndStaysOnRoad" methodname="FasterRider_OvertakesLaterallyWithoutBlockingAndStaysOnRoad" classname="Velo.Tests.EditMode.DraftingAndSteeringTests" runstate="Runnable" seed="212220581" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001563" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1039" name="Peloton100Riders_ExecutesCleanlyAndAllocatesZeroBytesInSteadyState" fullname="Velo.Tests.EditMode.DraftingAndSteeringTests.Peloton100Riders_ExecutesCleanlyAndAllocatesZeroBytesInSteadyState" methodname="Peloton100Riders_ExecutesCleanlyAndAllocatesZeroBytesInSteadyState" classname="Velo.Tests.EditMode.DraftingAndSteeringTests" runstate="Runnable" seed="1561810992" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.005302" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1037" name="PelotonBlobEffect_ProvidesStrongerDraftThanSingleLeader" fullname="Velo.Tests.EditMode.DraftingAndSteeringTests.PelotonBlobEffect_ProvidesStrongerDraftThanSingleLeader" methodname="PelotonBlobEffect_ProvidesStrongerDraftThanSingleLeader" classname="Velo.Tests.EditMode.DraftingAndSteeringTests" runstate="Runnable" seed="366285470" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.003144" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1040" name="FixedStepRunnerTests" fullname="Velo.Tests.EditMode.FixedStepRunnerTests" classname="Velo.Tests.EditMode.FixedStepRunnerTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001026" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1041" name="FixedStepRunner_AccumulatesAndProducesExact60HzTicks" fullname="Velo.Tests.EditMode.FixedStepRunnerTests.FixedStepRunner_AccumulatesAndProducesExact60HzTicks" methodname="FixedStepRunner_AccumulatesAndProducesExact60HzTicks" classname="Velo.Tests.EditMode.FixedStepRunnerTests" runstate="Runnable" seed="1562946233" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000454" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1042" name="FixedStepRunner_ClampsHugeFrameSpikesToAvoidSpiralOfDeath" fullname="Velo.Tests.EditMode.FixedStepRunnerTests.FixedStepRunner_ClampsHugeFrameSpikesToAvoidSpiralOfDeath" methodname="FixedStepRunner_ClampsHugeFrameSpikesToAvoidSpiralOfDeath" classname="Velo.Tests.EditMode.FixedStepRunnerTests" runstate="Runnable" seed="278880208" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000085" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1043" name="FtmsControllerAndPowerMatchTests" fullname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests" classname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.004847" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1045" name="BleMicroDropout_AutoReconnectsAndReacquiresControlPoint" fullname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests.BleMicroDropout_AutoReconnectsAndReacquiresControlPoint" methodname="BleMicroDropout_AutoReconnectsAndReacquiresControlPoint" classname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests" runstate="Runnable" seed="225500625" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.002484" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1047" name="CyclistProfileAndEquippedGear_FeedRiderPhysicsParamsAndZonesCorrectly" fullname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests.CyclistProfileAndEquippedGear_FeedRiderPhysicsParamsAndZonesCorrectly" methodname="CyclistProfileAndEquippedGear_FeedRiderPhysicsParamsAndZonesCorrectly" classname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests" runstate="Runnable" seed="1140935752" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000298" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1044" name="GeoidVE200_ResolvesProfile_ThrottlesCommands_AndAppliesSimAndErg" fullname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests.GeoidVE200_ResolvesProfile_ThrottlesCommands_AndAppliesSimAndErg" methodname="GeoidVE200_ResolvesProfile_ThrottlesCommands_AndAppliesSimAndErg" classname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests" runstate="Runnable" seed="1068761164" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000257" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1048" name="PairedDevicesStore_PersistsAndAutoConnectsSavedDevicesOnLaunch" fullname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests.PairedDevicesStore_PersistsAndAutoConnectsSavedDevicesOnLaunch" methodname="PairedDevicesStore_PersistsAndAutoConnectsSavedDevicesOnLaunch" classname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests" runstate="Runnable" seed="827244342" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001036" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1046" name="PowerMatch_ConvergesExternalCpsPedalsToTargetWithin3Watts" fullname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests.PowerMatch_ConvergesExternalCpsPedalsToTargetWithin3Watts" methodname="PowerMatch_ConvergesExternalCpsPedalsToTargetWithin3Watts" classname="Velo.Tests.EditMode.FtmsControllerAndPowerMatchTests" runstate="Runnable" seed="709257614" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000286" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1049" name="GamificationAndGarageTests" fullname="Velo.Tests.EditMode.GamificationAndGarageTests" classname="Velo.Tests.EditMode.GamificationAndGarageTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.008076" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1052" name="EventCategoriesAndStartingPen_EnforcesCategoriesAndTimeTrialNoDraft" fullname="Velo.Tests.EditMode.GamificationAndGarageTests.EventCategoriesAndStartingPen_EnforcesCategoriesAndTimeTrialNoDraft" methodname="EventCategoriesAndStartingPen_EnforcesCategoriesAndTimeTrialNoDraft" classname="Velo.Tests.EditMode.GamificationAndGarageTests" runstate="Runnable" seed="1146201568" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000631" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1050" name="PacerBubbleAndProgression_ScalesXpMultiplierAndCurrency_ZeroGc" fullname="Velo.Tests.EditMode.GamificationAndGarageTests.PacerBubbleAndProgression_ScalesXpMultiplierAndCurrency_ZeroGc" methodname="PacerBubbleAndProgression_ScalesXpMultiplierAndCurrency_ZeroGc" classname="Velo.Tests.EditMode.GamificationAndGarageTests" runstate="Runnable" seed="49116308" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000501" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1051" name="SegmentTimer_SubFrameAccuracy_Leaderboard_Jerseys_AndZeroGc" fullname="Velo.Tests.EditMode.GamificationAndGarageTests.SegmentTimer_SubFrameAccuracy_Leaderboard_Jerseys_AndZeroGc" methodname="SegmentTimer_SubFrameAccuracy_Leaderboard_Jerseys_AndZeroGc" classname="Velo.Tests.EditMode.GamificationAndGarageTests" runstate="Runnable" seed="1132654092" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000733" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="VirtualGarage_ModifiesVisualAssetIdsAndRealPhysics_AeroFasterFlat_ClimberFaster10Pct" fullname="Velo.Tests.EditMode.GamificationAndGarageTests.VirtualGarage_ModifiesVisualAssetIdsAndRealPhysics_AeroFasterFlat_ClimberFaster10Pct" methodname="VirtualGarage_ModifiesVisualAssetIdsAndRealPhysics_AeroFasterFlat_ClimberFaster10Pct" classname="Velo.Tests.EditMode.GamificationAndGarageTests" runstate="Runnable" seed="1192226065" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.005308" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[Phase07 Garage Physics] Flat 0% @250W: Aero=39.38 km/h vs Climber=36.71 km/h (delta=+2.67 km/h) | Climb 10% @250W: Climber=10.83 km/h vs Aero=10.56 km/h (delta=+0.27 km/h)
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1054" name="InteractiveMap2DAndDemTests" fullname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests" classname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.016020" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1058" name="CustomRoutesLibrary_SavesLoadsAndImportsGpxFiles" fullname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests.CustomRoutesLibrary_SavesLoadsAndImportsGpxFiles" methodname="CustomRoutesLibrary_SavesLoadsAndImportsGpxFiles" classname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests" runstate="Runnable" seed="219864868" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.010448" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1056" name="DemElevationService_DecodeTerrariumRgb_MatchesAwsMapzenSpec" fullname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests.DemElevationService_DecodeTerrariumRgb_MatchesAwsMapzenSpec" methodname="DemElevationService_DecodeTerrariumRgb_MatchesAwsMapzenSpec" classname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests" runstate="Runnable" seed="1076661513" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.003750" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1057" name="RoutePlanner2DService_ParsesOsrmGeoJson_DensifiesAndClosesLoops" fullname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests.RoutePlanner2DService_ParsesOsrmGeoJson_DensifiesAndClosesLoops" methodname="RoutePlanner2DService_ParsesOsrmGeoJson_DensifiesAndClosesLoops" classname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests" runstate="Runnable" seed="885435510" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000922" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1055" name="WebMercatorMath_RoundtripLatLonToTile_IsAccurateAcrossZooms" fullname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests.WebMercatorMath_RoundtripLatLonToTile_IsAccurateAcrossZooms" methodname="WebMercatorMath_RoundtripLatLonToTile_IsAccurateAcrossZooms" classname="Velo.Tests.EditMode.InteractiveMap2DAndDemTests" runstate="Runnable" seed="488780838" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000298" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1059" name="MapTo3DPipelineTests" fullname="Velo.Tests.EditMode.MapTo3DPipelineTests" classname="Velo.Tests.EditMode.MapTo3DPipelineTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.062943" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1064" name="DemTerrainRgbAndOsmSurfaceMapper_MatchSpecFormulas" fullname="Velo.Tests.EditMode.MapTo3DPipelineTests.DemTerrainRgbAndOsmSurfaceMapper_MatchSpecFormulas" methodname="DemTerrainRgbAndOsmSurfaceMapper_MatchSpecFormulas" classname="Velo.Tests.EditMode.MapTo3DPipelineTests" runstate="Runnable" seed="512101177" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000801" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1062" name="ElevationSmoother_EliminatesStaircaseNoiseAndBoundsSlopeJump" fullname="Velo.Tests.EditMode.MapTo3DPipelineTests.ElevationSmoother_EliminatesStaircaseNoiseAndBoundsSlopeJump" methodname="ElevationSmoother_EliminatesStaircaseNoiseAndBoundsSlopeJump" classname="Velo.Tests.EditMode.MapTo3DPipelineTests" runstate="Runnable" seed="1689771053" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000547" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1061" name="GeoProjectionEnu_RoundtripsWgs84WithinOneMillimeter" fullname="Velo.Tests.EditMode.MapTo3DPipelineTests.GeoProjectionEnu_RoundtripsWgs84WithinOneMillimeter" methodname="GeoProjectionEnu_RoundtripsWgs84WithinOneMillimeter" classname="Velo.Tests.EditMode.MapTo3DPipelineTests" runstate="Runnable" seed="1981768349" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000236" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1060" name="GpxImporter_DeduplicatesClosePointsAndComputesSummary" fullname="Velo.Tests.EditMode.MapTo3DPipelineTests.GpxImporter_DeduplicatesClosePointsAndComputesSummary" methodname="GpxImporter_DeduplicatesClosePointsAndComputesSummary" classname="Velo.Tests.EditMode.MapTo3DPipelineTests" runstate="Runnable" seed="1014505265" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000157" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1065" name="OsmOverpassParser_ExtractsRoadSurfaceAndBiomePolygonsFromJson" fullname="Velo.Tests.EditMode.MapTo3DPipelineTests.OsmOverpassParser_ExtractsRoadSurfaceAndBiomePolygonsFromJson" methodname="OsmOverpassParser_ExtractsRoadSurfaceAndBiomePolygonsFromJson" classname="Velo.Tests.EditMode.MapTo3DPipelineTests" runstate="Runnable" seed="1435385116" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001829" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1063" name="RoadSpline_TerrainCarving_AndBiomePropExclusion_GuaranteeCleanRoad" fullname="Velo.Tests.EditMode.MapTo3DPipelineTests.RoadSpline_TerrainCarving_AndBiomePropExclusion_GuaranteeCleanRoad" methodname="RoadSpline_TerrainCarving_AndBiomePropExclusion_GuaranteeCleanRoad" classname="Velo.Tests.EditMode.MapTo3DPipelineTests" runstate="Runnable" seed="502038730" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.058603" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1066" name="MultiplayerProtocolAndInterpolationTests" fullname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests" classname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.014401" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1067" name="BinaryProtocolV1_MatchesRustByteLayout_AndRoundtripsZeroGc" fullname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests.BinaryProtocolV1_MatchesRustByteLayout_AndRoundtripsZeroGc" methodname="BinaryProtocolV1_MatchesRustByteLayout_AndRoundtripsZeroGc" classname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests" runstate="Runnable" seed="1249516240" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.002757" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1070" name="HermiteExtrapolation_FadesOutAndEvictsDisconnectedRiderCleanly" fullname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests.HermiteExtrapolation_FadesOutAndEvictsDisconnectedRiderCleanly" methodname="HermiteExtrapolation_FadesOutAndEvictsDisconnectedRiderCleanly" classname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests" runstate="Runnable" seed="803807862" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.003357" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1069" name="HermiteInterpolation_IsC1Smooth_Under100msRtt30msJitter3PctLoss_AndZeroGc" fullname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests.HermiteInterpolation_IsC1Smooth_Under100msRtt30msJitter3PctLoss_AndZeroGc" methodname="HermiteInterpolation_IsC1Smooth_Under100msRtt30msJitter3PctLoss_AndZeroGc" classname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests" runstate="Runnable" seed="335215564" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.007320" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1068" name="LocalRiderReconciler_FollowsThreeErrorBands" fullname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests.LocalRiderReconciler_FollowsThreeErrorBands" methodname="LocalRiderReconciler_FollowsThreeErrorBands" classname="Velo.Tests.EditMode.MultiplayerProtocolAndInterpolationTests" runstate="Runnable" seed="2077965313" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000155" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1071" name="ProfileAndLiveAnalyticsTests" fullname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests" classname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.007309" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1073" name="CyclistProfile_HeightAndWeight_PropagateToRiderPhysicsParams" fullname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests.CyclistProfile_HeightAndWeight_PropagateToRiderPhysicsParams" methodname="CyclistProfile_HeightAndWeight_PropagateToRiderPhysicsParams" classname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests" runstate="Runnable" seed="60083108" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000099" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1072" name="CyclistProfileStore_PersistsAllFields_AndClampsInvalidValues" fullname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests.CyclistProfileStore_PersistsAllFields_AndClampsInvalidValues" methodname="CyclistProfileStore_PersistsAllFields_AndClampsInvalidValues" classname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests" runstate="Runnable" seed="635124018" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001524" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1074" name="LiveRideAnalyticsTracker_ComputesMetricsAndDrafting_WithZeroGcAlloc" fullname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests.LiveRideAnalyticsTracker_ComputesMetricsAndDrafting_WithZeroGcAlloc" methodname="LiveRideAnalyticsTracker_ComputesMetricsAndDrafting_WithZeroGcAlloc" classname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests" runstate="Runnable" seed="345819844" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000814" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1075" name="LiveRideAnalyticsTracker_PowerCurveMmp_DetectsPrsAndAutoFtpUpgrade" fullname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests.LiveRideAnalyticsTracker_PowerCurveMmp_DetectsPrsAndAutoFtpUpgrade" methodname="LiveRideAnalyticsTracker_PowerCurveMmp_DetectsPrsAndAutoFtpUpgrade" classname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests" runstate="Runnable" seed="1176064986" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000476" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1076" name="RideHistoryStore_PersistsRides_AndComputes90DayPmcCurve" fullname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests.RideHistoryStore_PersistsRides_AndComputes90DayPmcCurve" methodname="RideHistoryStore_PersistsRides_AndComputes90DayPmcCurve" classname="Velo.Tests.EditMode.ProfileAndLiveAnalyticsTests" runstate="Runnable" seed="2026130144" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.003741" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1077" name="SimulationDecouplingTests" fullname="Velo.Tests.EditMode.SimulationDecouplingTests" classname="Velo.Tests.EditMode.SimulationDecouplingTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.014594" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1079" name="DataAssembly_HasZeroUnityEngineReferences" fullname="Velo.Tests.EditMode.SimulationDecouplingTests.DataAssembly_HasZeroUnityEngineReferences" methodname="DataAssembly_HasZeroUnityEngineReferences" classname="Velo.Tests.EditMode.SimulationDecouplingTests" runstate="Runnable" seed="1882726784" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000121" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1078" name="SimulationAssembly_DoesNotReferencePresentationOrAddressablesOrUI" fullname="Velo.Tests.EditMode.SimulationDecouplingTests.SimulationAssembly_DoesNotReferencePresentationOrAddressablesOrUI" methodname="SimulationAssembly_DoesNotReferencePresentationOrAddressablesOrUI" classname="Velo.Tests.EditMode.SimulationDecouplingTests" runstate="Runnable" seed="632044032" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000174" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1080" name="SimulationWorld_RunsHeadlessAndDeterministically" fullname="Velo.Tests.EditMode.SimulationDecouplingTests.SimulationWorld_RunsHeadlessAndDeterministically" methodname="SimulationWorld_RunsHeadlessAndDeterministically" classname="Velo.Tests.EditMode.SimulationDecouplingTests" runstate="Runnable" seed="947058518" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.013828" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1081" name="SprintDVisualAndCameraTests" fullname="Velo.Tests.EditMode.SprintDVisualAndCameraTests" classname="Velo.Tests.EditMode.SprintDVisualAndCameraTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.006994" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1082" name="RideCameraController_CyclesAll6Modes_WithZeroGcAlloc" fullname="Velo.Tests.EditMode.SprintDVisualAndCameraTests.RideCameraController_CyclesAll6Modes_WithZeroGcAlloc" methodname="RideCameraController_CyclesAll6Modes_WithZeroGcAlloc" classname="Velo.Tests.EditMode.SprintDVisualAndCameraTests" runstate="Runnable" seed="1222418670" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001661" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1083" name="RiderVisualObserver_ArticulatedRig_SpinsWheelsAndCranks_WithZeroGcAlloc" fullname="Velo.Tests.EditMode.SprintDVisualAndCameraTests.RiderVisualObserver_ArticulatedRig_SpinsWheelsAndCranks_WithZeroGcAlloc" methodname="RiderVisualObserver_ArticulatedRig_SpinsWheelsAndCranks_WithZeroGcAlloc" classname="Velo.Tests.EditMode.SprintDVisualAndCameraTests" runstate="Runnable" seed="2051931360" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.002012" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1084" name="SprintECompanionAndHoloReplayTests" fullname="Velo.Tests.EditMode.SprintECompanionAndHoloReplayTests" classname="Velo.Tests.EditMode.SprintECompanionAndHoloReplayTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.040961" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1086" name="CompanionWebServer_ServesHtmlStateAndQueuesRemoteCommands" fullname="Velo.Tests.EditMode.SprintECompanionAndHoloReplayTests.CompanionWebServer_ServesHtmlStateAndQueuesRemoteCommands" methodname="CompanionWebServer_ServesHtmlStateAndQueuesRemoteCommands" classname="Velo.Tests.EditMode.SprintECompanionAndHoloReplayTests" runstate="Runnable" seed="448358477" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.031019" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1087" name="HoloReplayController_RecordsPrAndReplaysGhost_WithZeroGcAlloc" fullname="Velo.Tests.EditMode.SprintECompanionAndHoloReplayTests.HoloReplayController_RecordsPrAndReplaysGhost_WithZeroGcAlloc" methodname="HoloReplayController_RecordsPrAndReplaysGhost_WithZeroGcAlloc" classname="Velo.Tests.EditMode.SprintECompanionAndHoloReplayTests" runstate="Runnable" seed="1972584030" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.006413" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1085" name="QrCodeMatrixEncoder_GeneratesValidQrMatrixAndTexture" fullname="Velo.Tests.EditMode.SprintECompanionAndHoloReplayTests.QrCodeMatrixEncoder_GeneratesValidQrMatrixAndTexture" methodname="QrCodeMatrixEncoder_GeneratesValidQrMatrixAndTexture" classname="Velo.Tests.EditMode.SprintECompanionAndHoloReplayTests" runstate="Runnable" seed="1399052894" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.002623" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1088" name="ThemeCatalogIntegrityTests" fullname="Velo.Tests.EditMode.ThemeCatalogIntegrityTests" classname="Velo.Tests.EditMode.ThemeCatalogIntegrityTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.003349" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1090" name="ThemeDebugPrimitive_MapsAllRequiredAssetIds" fullname="Velo.Tests.EditMode.ThemeCatalogIntegrityTests.ThemeDebugPrimitive_MapsAllRequiredAssetIds" methodname="ThemeDebugPrimitive_MapsAllRequiredAssetIds" classname="Velo.Tests.EditMode.ThemeCatalogIntegrityTests" runstate="Runnable" seed="512433972" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001753" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1089" name="ThemeV1Stylized_MapsAllRequiredAssetIds" fullname="Velo.Tests.EditMode.ThemeCatalogIntegrityTests.ThemeV1Stylized_MapsAllRequiredAssetIds" methodname="ThemeV1Stylized_MapsAllRequiredAssetIds" classname="Velo.Tests.EditMode.ThemeCatalogIntegrityTests" runstate="Runnable" seed="1318412476" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000608" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1091" name="WorkoutTelemetryAndFitTests" fullname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests" classname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.042188" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1096" name="ActivityRecorder_CrashRecovery_AndBinaryFitExportRoundtripWithValidCrc" fullname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests.ActivityRecorder_CrashRecovery_AndBinaryFitExportRoundtripWithValidCrc" methodname="ActivityRecorder_CrashRecovery_AndBinaryFitExportRoundtripWithValidCrc" classname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests" runstate="Runnable" seed="1195527715" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.007665" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1093" name="MrcAndErgParsers_AndFtpTests_ComputeAccurateTargetsAndFtp" fullname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests.MrcAndErgParsers_AndFtpTests_ComputeAccurateTargetsAndFtp" methodname="MrcAndErgParsers_AndFtpTests_ComputeAccurateTargetsAndFtp" classname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests" runstate="Runnable" seed="505631667" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001051" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1098" name="StravaSyncService_BuildsAuthorizeUrlAndQueuesUploadOfflineWhenExpired" fullname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests.StravaSyncService_BuildsAuthorizeUrlAndQueuesUploadOfflineWhenExpired" methodname="StravaSyncService_BuildsAuthorizeUrlAndQueuesUploadOfflineWhenExpired" classname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests" runstate="Runnable" seed="219512599" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.002330" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1097" name="TelemetryHudController_FullTickWith100RidersAndElevationProfile_AllocatesZeroBytes" fullname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests.TelemetryHudController_FullTickWith100RidersAndElevationProfile_AllocatesZeroBytes" methodname="TelemetryHudController_FullTickWith100RidersAndElevationProfile_AllocatesZeroBytes" classname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests" runstate="Runnable" seed="971605314" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.027686" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1095" name="TrainingMetricsCalculator_ComputesExactNpIfTssAndFitnessCurve" fullname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests.TrainingMetricsCalculator_ComputesExactNpIfTssAndFitnessCurve" methodname="TrainingMetricsCalculator_ComputesExactNpIfTssAndFitnessCurve" classname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests" runstate="Runnable" seed="1401536461" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000212" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1094" name="WorkoutRunner_HandlesErgBiasSimFreeRideStarsAndAllocatesZeroBytes" fullname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests.WorkoutRunner_HandlesErgBiasSimFreeRideStarsAndAllocatesZeroBytes" methodname="WorkoutRunner_HandlesErgBiasSimFreeRideStarsAndAllocatesZeroBytes" classname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests" runstate="Runnable" seed="203534734" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000798" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1092" name="ZwoParser_ParsesReferenceWorkoutAndRoundtripsCleanly" fullname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests.ZwoParser_ParsesReferenceWorkoutAndRoundtripsCleanly" methodname="ZwoParser_ParsesReferenceWorkoutAndRoundtripsCleanly" classname="Velo.Tests.EditMode.WorkoutTelemetryAndFitTests" runstate="Runnable" seed="1721675038" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001602" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1099" name="ZeroGcTextFormatterTests" fullname="Velo.Tests.EditMode.ZeroGcTextFormatterTests" classname="Velo.Tests.EditMode.ZeroGcTextFormatterTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.001234" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1101" name="Formatter_AllocatesZeroBytesInSteadyState" fullname="Velo.Tests.EditMode.ZeroGcTextFormatterTests.Formatter_AllocatesZeroBytesInSteadyState" methodname="Formatter_AllocatesZeroBytesInSteadyState" classname="Velo.Tests.EditMode.ZeroGcTextFormatterTests" runstate="Runnable" seed="576145498" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000306" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1100" name="Formatter_ProducesExactStringsForIntFixedAndTimer" fullname="Velo.Tests.EditMode.ZeroGcTextFormatterTests.Formatter_ProducesExactStringsForIntFixedAndTimer" methodname="Formatter_ProducesExactStringsForIntFixedAndTimer" classname="Velo.Tests.EditMode.ZeroGcTextFormatterTests" runstate="Runnable" seed="211187559" result="Passed" start-time="2026-12-03 07:41:12Z" end-time="2026-12-03 07:41:12Z" duration="0.000111" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/ilyas/Library/Application Support/VELO/VELO/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

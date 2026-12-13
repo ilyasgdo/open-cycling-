@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Theme_Debug_Primitive
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Theme_Debug_Primitive
+  m_GUID: ad4fae5dc40424a04a99e08aaee4d17e
+  m_SerializeEntries:
+  - m_GUID: 01411ab32a7354dbcb6e7ab607a41c24
+    m_Address: theme_debug_primitive/Avatar_Rider_prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 01be440eed2f64b379843b85f8dec2bd
+    m_Address: theme_debug_primitive/Arch_KOM_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 037fe43eb059147e2977d3a9573a6982
+    m_Address: theme_debug_primitive/Env_Tree_Oak_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 05bcc6ad1b2f946998956926d161c13f
+    m_Address: theme_debug_primitive/Bike_Wheel_Deep_prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 11c68b27279c44538b5f1efcc2063084
+    m_Address: theme_debug_primitive/Env_Water_Surface_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1676de56c040048a7b5521a8c193bd11
+    m_Address: theme_debug_primitive/Arch_Interval_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18b2eb60a50c74fde98b7ee63620ba41
+    m_Address: theme_debug_primitive/Road_Gravel_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19857f396b1754b1085f8326bb092a70
+    m_Address: theme_debug_primitive/Arch_KOM_prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b5cbe63931ab4883848dbcb88a473be
+    m_Address: theme_debug_primitive/Arch_StartFinish_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 468d6ce92ee91444f9c86e6693f58ccf
+    m_Address: theme_debug_primitive/Arch_StartFinish_prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49bb6dfe9e28444debf12787aee1ee71
+    m_Address: theme_debug_primitive/Road_Bridge_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4af91ee1066f444ee937551b7c1a0d72
+    m_Address: theme_debug_primitive/Road_Asphalt_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5bac506247f114f91b2ef7f27032f34f
+    m_Address: theme_debug_primitive/Env_Guardrail_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b701b052737a4ea7be767bac3744e14
+    m_Address: theme_debug_primitive/Road_Tunnel_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a3288016cc714b04a15aa084047cd25
+    m_Address: theme_debug_primitive/Avatar_Rider_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cb31b5aa3d0d428e9cebefa08eab11b
+    m_Address: theme_debug_primitive/Env_Rock_Alpine_mesh
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 846e6412521f34f808976fcf2517c0a3
+    m_Address: theme_debug_primitive/Bike_Frame_Aero_prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a260e97cd50b44feaf2bf3548e752d6
+    m_Address: theme_debug_primitive/Bike_Wheel_Deep_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8afd6ce4530404bbe940a113f38ce0d0
+    m_Address: theme_debug_primitive/Env_Tree_Pine_mesh
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9052368f11e844495b160196f8e08953
+    m_Address: theme_debug_primitive/Env_Tree_Pine_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9399b1ae08a4d4929bce1954b417d095
+    m_Address: theme_debug_primitive/Arch_Sprint_prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9becefa05bc9d4cfd8fe5fbfc0468de1
+    m_Address: theme_debug_primitive/Env_Rock_Alpine_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a221b80c1e70a49a7aba03922c76b8ec
+    m_Address: theme_debug_primitive/Env_Tree_Oak_mesh
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4f7d0310a21e4a98a5b98d69b397e21
+    m_Address: theme_debug_primitive/Env_Building_Urban_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7b5e6a2e5743435eb008e7b1f4ea469
+    m_Address: theme_debug_primitive/Arch_Interval_prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac3f8bd2c71604940b10a8f6f167b85b
+    m_Address: theme_debug_primitive/Bike_Wheel_Standard_prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad8b7f371af2a48dfb06b86662539665
+    m_Address: theme_debug_primitive/Bike_Frame_Aero_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b15ee5271f81e4fe0a317088b35812e7
+    m_Address: theme_debug_primitive/Bike_Frame_Climber_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b21c5129a02c54535b455b61b4acf8dd
+    m_Address: theme_debug_primitive/Env_Building_Rural_mesh
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8e470ea05e1a42bb9fc9b9bedc40ea8
+    m_Address: theme_debug_primitive/Road_Cobblestone_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7e3b096333a84cd6b0a5ad5913a497f
+    m_Address: theme_debug_primitive/Arch_Sprint_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e48dc0a75cf704b5e8836657c1bc969f
+    m_Address: theme_debug_primitive/Env_Guardrail_mesh
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edeb891af02274f8ca7984dfecf41f4d
+    m_Address: theme_debug_primitive/Bike_Frame_Climber_prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef7d8b7a68bd84156b766311f94078ab
+    m_Address: theme_debug_primitive/Env_Building_Rural_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5c973110f1ae4cdd9642964f48e2561
+    m_Address: theme_debug_primitive/Bike_Wheel_Standard_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7572124e531d482ba2a588cccbe0f7c
+    m_Address: theme_debug_primitive/Env_Building_Urban_mesh
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ff296d059062c404398b3ddecc7be764
+    m_Address: theme_debug_primitive/Env_Spectator_mesh
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ffab306ec270a42a0aab5df22efdec9e
+    m_Address: theme_debug_primitive/Env_Spectator_mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 66c64ac8bc279441f8619e4027fee7de, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: c8cd4b2755242446298807d5f79f74e4, type: 2}
+    - {fileID: 11400000, guid: af719730b1596470dbc5e28e363b9dc1, type: 2}

@@ -1,0 +1,11 @@
+[package]
+name = "velo-bots"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+velo-physics = { path = "../velo-physics" }
+velo-protocol = { path = "../velo-protocol" }

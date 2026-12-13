@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecc636ab22a3c41bab55306330130e13, type: 3}
+  m_Name: LightingProfile_Theme_v2_Photoreal
+  m_EditorClassIdentifier: Velo.Presentation::Velo.Presentation.Assets.ThemeLightingProfileSO
+  SunColor: {r: 1, g: 0.94, b: 0.84, a: 1}
+  SunIntensity: 1.6
+  SunEulerAngles: {x: 34, y: -32, z: 0}
+  AmbientSkyColor: {r: 0.56, g: 0.72, b: 0.92, a: 1}
+  AmbientEquatorColor: {r: 0.54, g: 0.6, b: 0.66, a: 1}
+  AmbientGroundColor: {r: 0.24, g: 0.28, b: 0.22, a: 1}
+  CameraClearColor: {r: 0.42, g: 0.64, b: 0.86, a: 1}
+  SkyboxMaterial: {fileID: 2100000, guid: bd2f72badf9e44f60b5c8e2ceecd05a8, type: 2}
+  EnableFog: 1
+  FogColor: {r: 0.72, g: 0.82, b: 0.92, a: 1}
+  FogDensity: 0.00075
+  PostProcessProfile: {fileID: 11400000, guid: 777ed6727431a46be846947bb6b2a082, type: 2}
